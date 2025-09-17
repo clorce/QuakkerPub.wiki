@@ -7,18 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.6.0] - 2025-09-10
 ### Added
-- **Operator selection for SMS: Added the ability to choose the operator when sending SMS.
-- **Addition of default country code: A new setting allowing phone numbers to be entered without the country code prefix.
-- **Addition of time zone: Time zone information has been added.
-- **New option in settings – System Setup Information: Displays details such as the connected WebSocket and the time zone.
-- **Added information about available SMS messages in the SMS panel: Includes an infotip explaining why some messages may be unavailable. Users might not have access to all messages, but they can see how many are available.
+- **Operator selection for SMS:** Added the ability to choose the operator when sending SMS.
+- **Addition of default country code:** A new setting allowing phone numbers to be entered without the country code prefix.
+- **Addition of time zone:** Time zone information has been added.
+- **New option in settings – System Setup Information:** Displays details such as the connected WebSocket and the time zone.
+- **Added information about available SMS messages in the SMS panel:** Includes an infotip explaining why some messages may be unavailable. Users might not have access to all messages, but they can see how many are available.
 
 ### Changed
-- **Clicking on the date and time below an SMS message no longer navigates to the task record.
-- **When assigning a task to a Missed or Failed Call, if there are multiple records with the same number, the history shows the assignment linked to the number, not to any random record—unless a specific tile is selected.
+- Clicking on the date and time below an SMS message no longer navigates to the task record.
+- When assigning a task to a Missed or Failed Call, if there are multiple records with the same number, the history shows the assignment linked to the number, not to any random record—unless a specific tile is selected.
 
 ### General
-- **Code refactoring and bug fixes.
+- Code refactoring and bug fixes.
 
 ## [0.4.0] - 2025-05-29
 
